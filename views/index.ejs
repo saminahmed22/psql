@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="">
+      <h3>Search</h3>
+      <form action="/search" method="get">
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name" />
+        <button type="submit">Search</button>
+      </form>
+    </div>
+    <a href="/new">Create new user</a>
+    <a href="/delete">Delete all user</a>
+    <pre>
+      <%= JSON.stringify(usernames, null, 1)  %>
+    </pre>
+  </body>
+</html>
